@@ -1,0 +1,11 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/students\",\"status\":\"200\",\"responseTime\":\"30.572\"}","timestamp":"2025-08-07T14:48:53.451Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/students\",\"status\":\"200\",\"responseTime\":\"1.316\"}","timestamp":"2025-08-07T14:48:58.703Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/students\",\"status\":\"201\",\"responseTime\":\"1.319\"}","timestamp":"2025-08-07T14:49:03.093Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/students\",\"status\":\"200\",\"responseTime\":\"1.156\"}","timestamp":"2025-08-07T14:49:15.089Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/students\",\"status\":\"201\",\"responseTime\":\"1.125\"}","timestamp":"2025-08-07T14:49:25.987Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding a new student","timestamp":"2025-08-07T14:50:10.534Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/students\",\"status\":\"200\",\"responseTime\":\"30.863\"}","timestamp":"2025-08-07T14:50:10.547Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/students\",\"status\":\"201\",\"responseTime\":\"1.826\"}","timestamp":"2025-08-07T14:50:25.519Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding a new student","timestamp":"2025-08-07T14:50:29.269Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/students\",\"status\":\"200\",\"responseTime\":\"2.361\"}","timestamp":"2025-08-07T14:50:29.271Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/students\",\"status\":\"201\",\"responseTime\":\"1.127\"}","timestamp":"2025-08-07T14:50:32.557Z"}
